@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+div{
+    width: 100px;
+    height: 100px;
+    margin: 5px;
+    border: 1px solid #000;
+    text-align: center;
+    padding-top: 40px;
+    transition-delay: 1s;
+}
+body:hover div{
+    width: 1265px;
+}
+.ease{
+    background: #fbf8cc;
+    transition: 5s ease;
+}
+.linear{
+    background: #ffcfd2;
+    transition: 5s linear;
+}
+.ease-in{
+    background: #cfbaf0;
+    transition: 5s ease-in;
+}
+.ease-out{
+    background: #90dbf4;
+    transition: 5s ease-out;
+}
+.ease-in-out{
+    background: #98f5e1;
+    transition: 5s ease-in-out;
+}
